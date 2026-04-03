@@ -1,0 +1,77 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.scientificcalculator"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+8-->/project/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->/project/app/src/main/AndroidManifest.xml
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] /root/.gradle/caches/transforms-3/ac7b0bc9bf981666d169839bd03e91fc/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.scientificcalculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] /root/.gradle/caches/transforms-3/ac7b0bc9bf981666d169839bd03e91fc/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] /root/.gradle/caches/transforms-3/ac7b0bc9bf981666d169839bd03e91fc/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.scientificcalculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] /root/.gradle/caches/transforms-3/ac7b0bc9bf981666d169839bd03e91fc/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] /root/.gradle/caches/transforms-3/ac7b0bc9bf981666d169839bd03e91fc/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/project/app/src/main/AndroidManifest.xml:3:5-13:19
+18        android:allowBackup="true"
+18-->/project/app/src/main/AndroidManifest.xml:4:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] /root/.gradle/caches/transforms-3/ac7b0bc9bf981666d169839bd03e91fc/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="Calculator"
+22-->/project/app/src/main/AndroidManifest.xml:5:9-35
+23        android:theme="@style/AppTheme" >
+23-->/project/app/src/main/AndroidManifest.xml:6:9-40
+24        <activity
+24-->/project/app/src/main/AndroidManifest.xml:7:9-12:20
+25            android:name="com.example.scientificcalculator.MainActivity"
+25-->/project/app/src/main/AndroidManifest.xml:7:19-47
+26            android:exported="true" >
+26-->/project/app/src/main/AndroidManifest.xml:7:48-71
+27            <intent-filter>
+27-->/project/app/src/main/AndroidManifest.xml:8:13-11:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->/project/app/src/main/AndroidManifest.xml:9:17-68
+28-->/project/app/src/main/AndroidManifest.xml:9:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->/project/app/src/main/AndroidManifest.xml:10:17-76
+30-->/project/app/src/main/AndroidManifest.xml:10:27-74
+31            </intent-filter>
+32        </activity>
+33
+34        <provider
+34-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+35            android:name="androidx.startup.InitializationProvider"
+35-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+36            android:authorities="com.example.scientificcalculator.androidx-startup"
+36-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+37            android:exported="false" >
+37-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+38            <meta-data
+38-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+39                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+39-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+40                android:value="androidx.startup" />
+40-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-3/86ab326b2021aca7db2b88a78f60bcc3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+41            <meta-data
+41-->[androidx.lifecycle:lifecycle-process:2.4.1] /root/.gradle/caches/transforms-3/84b1cb8b1b5f50723e7e0c3e8a8d361f/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+42                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+42-->[androidx.lifecycle:lifecycle-process:2.4.1] /root/.gradle/caches/transforms-3/84b1cb8b1b5f50723e7e0c3e8a8d361f/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+43                android:value="androidx.startup" />
+43-->[androidx.lifecycle:lifecycle-process:2.4.1] /root/.gradle/caches/transforms-3/84b1cb8b1b5f50723e7e0c3e8a8d361f/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+44        </provider>
+45    </application>
+46
+47</manifest>
